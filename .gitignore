@@ -1,0 +1,9 @@
+# Environment variables
+.env
+
+# Backup files
+*.bak
+
+# Temporary deployment files
+bucket-policy.json
+route53-change.json
